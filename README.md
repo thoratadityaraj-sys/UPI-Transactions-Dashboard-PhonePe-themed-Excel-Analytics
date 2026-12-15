@@ -62,8 +62,9 @@ India processes billions of UPI payments a month, and PhonePe leads the market. 
 
 **Interactivity:** 4 slicers (City, Gender, Merchant Name, Merchant Category), each connected to every pivot through Report Connections.
 
-![KPI Cards](images/kpi-cards.png)
-![Heat Map](images/heatmap.png)
+![KPI Cards](Images/KPI.png)
+![Heat Map](Images/Heatmap.png)
+![Slicers](Images/Slicers.png)
 
 ---
 
@@ -96,7 +97,6 @@ India processes billions of UPI payments a month, and PhonePe leads the market. 
 - The data is **simulated**, so patterns (for example, near-uniform states and banks) are flatter than real-world UPI
 - A single month means no seasonality or trend beyond daily and hourly patterns
 - Kerala has almost no transactions (₹0.14 Cr), which looks like a generation artifact rather than a real insight
-- Excel's Filled Map needs an internet connection, and map charts cannot read pivot tables directly (so values are pulled out by formula)
 
 **Next Steps**
 - Rebuild in **Power BI** and **SQL** for comparison
@@ -120,9 +120,7 @@ India processes billions of UPI payments a month, and PhonePe leads the market. 
 ├── README.md
 ├── PhonePe_Dashboard_Sample.xlsx   # dashboard with a sampled dataset (small)
 ├── images/                         # screenshots
-└── docs/Project_Summary.docx
 ```
-The full 500K-row workbook is too large for GitHub. Download it from [link].
 
 ## 👤 Author
-**Adityaraj Thorat** · [LinkedIn](your-link) · [Email](your-email)
+**Adityaraj Thorat** ·
