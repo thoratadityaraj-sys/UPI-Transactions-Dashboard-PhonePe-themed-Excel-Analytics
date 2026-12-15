@@ -1,6 +1,6 @@
 # 💜 UPI Transactions Dashboard | PhonePe-themed Excel Analytics
 
-![Dashboard Preview](images/dashboard-full.png)
+![Dashboard Preview](Images/Dashboard.png)
 
 > An interactive Excel dashboard built on **502,887 simulated UPI transactions** (May 2026). It tracks volume, value, success rate, fraud flags, and peak usage windows across apps, banks, states, and merchant categories.
 
