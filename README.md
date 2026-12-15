@@ -121,6 +121,7 @@ India processes billions of UPI payments a month, and PhonePe leads the market. 
 ├── PhonePe_Dashboard_Sample.xlsx   # dashboard with a sampled dataset (small)
 ├── images/                         # screenshots
 ```
+The full 500K-row workbook is too large for GitHub. Download it from [https://drive.google.com/drive/folders/1WGegqhDUxO9uVtTp9ZAiplg7PHE5_Wo7?usp=drive_link].
 
 ## 👤 Author
 **Adityaraj Thorat** 
