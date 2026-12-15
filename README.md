@@ -123,4 +123,4 @@ India processes billions of UPI payments a month, and PhonePe leads the market. 
 ```
 
 ## 👤 Author
-**Adityaraj Thorat** ·
+**Adityaraj Thorat** 
